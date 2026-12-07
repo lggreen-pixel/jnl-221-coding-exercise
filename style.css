@@ -1,0 +1,182 @@
+/* ==========================================================
+   Robot Umps story: style.css
+   ========================================================== */
+
+/* ---------- Design tokens ---------- */
+:root {
+  --color-text: #1f2328;
+  --color-muted: #5b6370;
+  --color-heading: #0b2545;
+  --color-accent: #c8102e;
+  --color-rule: #d9dde3;
+  --color-bg: #fff0e7;
+
+  --font-serif: Georgia, "Times New Roman", serif;
+  --font-sans: "Helvetica Neue", Arial, sans-serif;
+
+  --measure: 42rem; /* comfortable reading width */
+  --space: 1.25rem;
+}
+
+/* ---------- Base ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+}
+
+body {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: 2rem var(--space) 4rem;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-serif);
+  font-size: 1.125rem;
+  line-height: 1.7;
+}
+
+/* ---------- Headline and byline ---------- */
+h1 {
+  margin: 0 0 0.5rem;
+  color: var(--color-heading);
+  font-family: var(--font-sans);
+  font-size: 2.5rem;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+/* Class selector: byline under the headline */
+.byline {
+  margin: 0 0 var(--space);
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--color-rule);
+  color: var(--color-muted);
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* ---------- Subheadings ---------- */
+/* h2 acts as the story's deck/summary line */
+h2 {
+  margin: var(--space) 0;
+  color: var(--color-muted);
+  font-family: var(--font-sans);
+  font-size: 1.35rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+h3 {
+  margin: 2.5rem 0 0.75rem;
+  padding-top: 1rem;
+  border-top: 3px solid var(--color-accent);
+  color: var(--color-heading);
+  font-family: var(--font-sans);
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+h4 {
+  margin: 2rem 0 0.5rem;
+  color: var(--color-accent);
+  font-family: var(--font-sans);
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* ---------- Story text ---------- */
+p {
+  margin: 0 0 var(--space);
+}
+
+/* ---------- Images and captions ---------- */
+figure {
+  margin: 1.5rem 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+figcaption {
+  margin-top: 0.5rem;
+  color: var(--color-muted);
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+/* ---------- Datawrapper embeds ---------- */
+iframe {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin: 1.5rem 0 0;
+  border: none;
+}
+
+/* Captions that follow a chart sit tight underneath it */
+iframe + script + figcaption {
+  margin: 0.5rem 0 1.75rem;
+}
+
+/* ---------- Links ---------- */
+a {
+  color: var(--color-accent);
+  text-underline-offset: 0.15em;
+}
+
+a:hover,
+a:focus {
+  color: var(--color-heading);
+}
+
+/* ---------- Tablet and desktop ---------- */
+@media (min-width: 48em) {
+  body {
+    padding-top: 3rem;
+  }
+
+  h1 {
+    font-size: 3rem;
+  }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 40em) {
+  body {
+    padding: 1.25rem 1rem 3rem;
+    font-size: 1.0625rem;
+    line-height: 1.65;
+  }
+
+  h1 {
+    font-size: 1.9rem;
+  }
+
+  h2 {
+    font-size: 1.15rem;
+  }
+
+  h3 {
+    font-size: 1.35rem;
+  }
+
+  h4 {
+    font-size: 1rem;
+  }
+}
